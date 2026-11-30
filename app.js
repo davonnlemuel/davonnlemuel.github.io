@@ -469,7 +469,7 @@
     'e.t': 'Sertifikasi', 'e.h1': 'Sertifikasi', 'e.h2': 'Penerbit', 'e.h3': 'Tanggal', 'e.h4': 'Kredensial',
     'e1': 'Certified International Specialist in Data Modelling', 'e1d': 'Agu 2025 - Agu 2028',
     'e2': 'Ujian matematika aktuaria', 'e2d': 'Feb 2026',
-    'e10': 'Sertifikasi kompetensi, sertifikat dalam proses', 'e10d': 'Nov 2026',
+    'e10t': 'BNSP Analis Data', 'e10d': 'Nov 2026',
     'e3': '70/100; speaking C2', 'e3d': 'Jul 2026',
     'e5': 'Studi kasus marine liability', 'e5d': 'Agu 2026',
     'e6': 'Analisis data, forensic technology', 'e6d': 'Agu 2026',
