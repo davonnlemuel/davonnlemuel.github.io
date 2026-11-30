@@ -468,7 +468,7 @@
     's.5': 'Kompetensi inti', 's.5v': '<ul class="tools-used comp"><li>Analisis data eksploratif</li><li>Data cleaning dan preparation</li><li>Visualisasi data</li><li>Pembuatan dashboard</li><li>Analisis statistik</li><li>Statistika Bayesian</li><li>Pemodelan prediktif</li><li>Machine learning</li><li>A/B testing</li><li>Analisis funnel dan cohort</li><li>Web analytics</li><li>Analisis media sosial</li><li>Analisis risiko</li><li>Analitik aktuaria</li><li>Pricing asuransi</li><li>Valuasi PSAK 24</li></ul>',
     'e.t': 'Sertifikasi', 'e.h1': 'Sertifikasi', 'e.h2': 'Penerbit', 'e.h3': 'Tanggal', 'e.h4': 'Kredensial',
     'e1': 'Certified International Specialist in Data Modelling', 'e1d': 'Agu 2025 - Agu 2028',
-    'e2': 'Ujian matematika aktuaria', 'e2d': 'Feb 2026',
+    'e2t': 'A60 Matematika Aktuaria', 'e2d': 'Feb 2026',
     'e10t': 'BNSP Analis Data', 'e10d': 'Nov 2026',
     'e3': '70/100; speaking C2', 'e3d': 'Jul 2026',
     'e5': 'Studi kasus marine liability', 'e5d': 'Agu 2026',
